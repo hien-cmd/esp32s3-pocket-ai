@@ -2,7 +2,7 @@
 
 A voice assistant on a tiny e paper board. Hold a button, ask a question out loud, and read ChatGPT's answer on the screen. Long answers are split into pages you swipe through, like the previous e-reader I built. Available in 30+ languages, including latin, cyrillic, CJK,...
 
-![https://github.com/hien-cmd/esp32s3-pocket-ai/blob/f631b80cf9cefa643e4688bbc90c003ea2392e27/pocket-ai-image.jpeg]
+![image alt]{https://github.com/hien-cmd/esp32s3-pocket-ai/blob/f631b80cf9cefa643e4688bbc90c003ea2392e27/pocket-ai-image.jpeg}
 
 ## How it works
 
